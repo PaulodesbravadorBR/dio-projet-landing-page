@@ -1,0 +1,204 @@
+/* =========== GLOBAL SETTINGS =========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+button, a {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* =========== BANNER =========== */
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/banner.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner-content img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    color: #39A2F2;
+    text-shadow: 0 0 10px rgba(57,162,242,0.6);
+}
+
+.banner p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 1.2rem;
+}
+
+.banner button {
+    padding: 14px 32px;
+    background: transparent;
+    border: 2px solid #39A2F2;
+    color: #39A2F2;
+    font-size: 1.1rem;
+    border-radius: 6px;
+}
+
+.banner button:hover {
+    background: #39A2F2;
+    color: #000;
+}
+
+/* =========== SEÇÃO O QUE VOU APRENDER =========== */
+#course-content {
+    padding: 80px 20px;
+    text-align: center;
+    background: radial-gradient(circle at top, #052033, #000000);
+}
+
+#course-content h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    color: #39A2F2;
+}
+
+#course-content p {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+.modules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.module {
+    padding: 18px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(57,162,242,0.4);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+}
+
+.module span {
+    color: #39A2F2;
+    font-weight: bold;
+}
+
+.module:hover {
+    transform: translateY(-4px);
+    border-color: #39A2F2;
+    box-shadow: 0 0 12px rgba(57,162,242,0.6);
+}
+
+/* =========== PARALLAX =========== */
+#transform-world {
+    height: 250px;
+    background: url('assets/images/parallax.jpg') center/cover fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(0,0,0,0.6);
+}
+
+/* =========== DESAFIOS PROFISSIONAIS =========== */
+#professional-challenges {
+    padding: 80px 20px;
+    text-align: center;
+    background: #000;
+}
+
+#professional-challenges h2 {
+    color: #39A2F2;
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+#professional-challenges p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+/* =========== RODAPÉ =========== */
+footer {
+    padding: 25px;
+    background: #020b13;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.1rem;
+}
+
+footer a {
+    color: #39A2F2;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.dio-logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/* =========== RESPONSIVIDADE =========== */
+@media (max-width: 768px) {
+    .banner h1 { font-size: 2rem; }
+    .banner p { font-size: 1rem; }
+    #course-content h2, #professional-challenges h2 { font-size: 1.8rem; }
+    #transform-world { font-size: 1.4rem; }
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #ff6b00;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: background .18s ease, transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover {
+  background: #ff7f2a;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.14);
+}
+.btn:focus {
+  outline: 3px solid rgba(255,107,0,0.18);
+  outline-offset: 2px;
+}
